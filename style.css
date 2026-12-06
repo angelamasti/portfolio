@@ -209,7 +209,7 @@ html.intro-exiting .page-loader{animation:loader-lift var(--loader-exit-duration
 .project-index{position:absolute;bottom:var(--gutter);left:25%;transform:translateX(-50%);color:var(--muted)}
 .project-rail{--case-width:min(28.125vw,51svh);--case-height:calc(var(--case-width) * 1.13);position:absolute;inset:0 0 0 50%;border-left:1px solid #19161714;overflow:hidden}
 .project-guide{position:absolute;top:50%;left:50%;right:0;height:1px;background:#19161712;pointer-events:none;z-index:1}
-.project-guide::before,.project-guide::after{content:"";position:absolute;top:calc(50% + .5px);width:calc(19 * var(--scale));height:calc(24 * var(--scale));background:url(assets/project-guide.svg) center/contain no-repeat;transform:translateY(-50%)}
+.project-guide::before,.project-guide::after{content:"";position:absolute;top:calc(50% - .5px);width:calc(19 * var(--scale));height:calc(24 * var(--scale));background:url(assets/project-guide.svg) center/contain no-repeat;transform:translateY(-50%)}
 .project-guide::before{left:calc(.5px - 1.5 * var(--scale))}
 .project-guide::after{right:0;transform:translateY(-50%) scaleX(-1)}
 .project-card{position:absolute;top:50%;left:52%;width:var(--case-width);height:var(--case-height);overflow:hidden;transform:translate(-50%,calc(-50% + var(--case-y,0px))) scale(var(--case-scale,1));opacity:var(--case-opacity,1);z-index:var(--case-z,1)}
@@ -388,8 +388,6 @@ html:has(.resume[open]){overflow:hidden}
 @keyframes resume-out{to{transform:translateX(100%)}}
 @keyframes resume-veil{from{opacity:0}to{opacity:1}}
 .resume-toolbar{flex:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:calc(20 * var(--scale));border-bottom:1px solid #1916171f;color:#918f90;font:calc(14 * var(--scale))/1.2 var(--mono);text-transform:uppercase}
-.resume-download{color:inherit;text-decoration:none;text-transform:inherit}
-.resume-download:is(:hover,:focus-visible){color:var(--ink)}
 .resume-scroll{min-height:0;overflow:auto;overscroll-behavior:contain;padding:20px 20px 28px}
 .resume-profile{display:grid;grid-template-columns:minmax(0,1fr) 126px;align-items:start;gap:20px;padding:0 7px 20px 0}
 .resume-summary,.resume-profile .resume-tabs{grid-column:1/-1}
