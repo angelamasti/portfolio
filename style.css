@@ -388,7 +388,8 @@ html:has(.resume[open]){overflow:hidden}
 @keyframes resume-out{to{transform:translateX(100%)}}
 @keyframes resume-veil{from{opacity:0}to{opacity:1}}
 .resume-toolbar{flex:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:calc(20 * var(--scale));border-bottom:1px solid #1916171f;color:#918f90;font:calc(14 * var(--scale))/1.2 var(--mono);text-transform:uppercase}
-.resume-download{cursor:default;text-transform:inherit}
+.resume-download{color:inherit;text-decoration:none;text-transform:inherit}
+.resume-download:is(:hover,:focus-visible){color:var(--ink)}
 .resume-scroll{min-height:0;overflow:auto;overscroll-behavior:contain;padding:20px 20px 28px}
 .resume-profile{display:grid;grid-template-columns:minmax(0,1fr) 126px;align-items:start;gap:20px;padding:0 7px 20px 0}
 .resume-summary,.resume-profile .resume-tabs{grid-column:1/-1}

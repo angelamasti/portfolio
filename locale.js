@@ -60,7 +60,7 @@ if (siteEnglish) {
     "Обо мне": "About",
     "Отзывы": "Testimonials",
     "Связаться": "Get in touch",
-    "Смотреть резюме": "View résumé",
+    "Смотреть резюме": "View CV",
     "Контакты": "Contact",
     "Закрыть контакты": "Close contact details",
     "С 2024 года": "Designing since 2024",
@@ -112,12 +112,11 @@ if (siteEnglish) {
     "пообщаться": "talk",
     "Ангела М": "Angela M",
     "[ X ] Закрыть": "[ X ] Close",
-    "PDF появится позже": "PDF coming later",
     "Скачать PDF": "Download PDF",
     "Екатеринбург": "Yekaterinburg",
     "Удалённо": "Remote",
     "Проектирую многостраничные сайты, интернет-магазины и связанные с ними сервисы — личные кабинеты, десктопные и мобильные приложения. Веду дизайн от структуры и концепции до передачи макетов и проверки реализации. Провожу брифинги и защищаю решения перед заказчиками на русском и английском.": "I design multipage websites, online stores and related products, including account portals and desktop and mobile apps. I take projects from information architecture and concept through design handoff and implementation review. I lead briefings and present design decisions to clients in Russian and English.",
-    "Разделы резюме": "Résumé sections",
+    "Разделы резюме": "CV sections",
     "Опыт работы": "Work experience",
     "Навыки и образование": "Skills & education",
     "Окт–дек 2026": "Oct–Dec 2026",
@@ -186,6 +185,7 @@ if (siteEnglish) {
   document.querySelector('.review-quote').lang = 'en';
   document.documentElement.lang = 'en';
   document.title = 'Angela Masti. Portfolio';
+  document.querySelector('.resume-download').download = 'Angela Masti - CV.pdf';
 }
 
 for (const link of document.querySelectorAll('[data-language]')) {
