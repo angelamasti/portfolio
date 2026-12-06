@@ -121,8 +121,8 @@ if (siteEnglish) {
     "Опыт работы": "Work experience",
     "Навыки и образование": "Skills & education",
     "Окт–дек 2026": "Oct–Dec 2026",
-    "Разработала концепцию главной страницы и страницу товара с конфигуратором. Вела презентации и переговоры с заказчиком на английском. Сайт в разработке.": "I designed the homepage concept and a product page with a configurator. I presented the work and negotiated with the client in English. The site is in development.",
-    "Разработала лендинг, фирменный стиль и SMM-материалы для сервиса по продвижению бизнесов в нейросетях. Лендинг в разработке.": "I designed a landing page, visual identity and social media assets for a service that helps businesses gain visibility in AI-generated responses. The landing page is in development.",
+    "Разработала концепцию главной страницы и страницу товара с конфигуратором. Вела презентации и переговоры с заказчиком на английском. Сайт в разработке": "I designed the homepage concept and a product page with a configurator. I presented the work and negotiated with the client in English. The site is in development.",
+    "Разработала фирменный стиль, лендинг и smm-материалы для сервиса по продвижению бизнесов в нейросетях. Лендинг в разработке": "I designed the visual identity, landing page and social media assets for a service that helps businesses gain visibility in AI-generated responses. The landing page is in development.",
     "SMM-материалы.": "Social media assets.",
     "Готовила макеты для сториз, постов и кейсов в Instagram, LinkedIn, Awwwards для клиентских и студийных проектов.": "I designed stories, posts and case studies for Instagram, LinkedIn and Awwwards for client and studio projects.",
     "Фев 2025–окт 2026": "Feb 2025–Oct 2026",
@@ -136,7 +136,7 @@ if (siteEnglish) {
     "Ваш Ломбард": "Vash Lombard",
     "Спроектировала 3 из 4 продуктов в экосистеме ломбарда: корпоративный сайт на 30+ страниц, интернет-магазин и личный кабинет со сценариями менеджмента займов и имущества. В запущенный MVP вошли главная страница, калькулятор займа, интернет-магазин, базовая версия кабинета.": "I designed three of the four products in the pawnshop’s ecosystem: a 30+ page corporate site, an online store and a customer portal for managing loans and pledged assets. The MVP included the homepage, loan calculator, online store and a basic customer portal.",
     "Скорей Залей.": "Skorey Zaley.",
-    "Спроектировала 3 продукта для экосистемы компании, обслуживающей топливные карты: кабинет менеджера УК и кабинет диспетчера для управления топливными картами, мобильное приложение водителя, корпоративный сайт. Макеты свёрстаны, публичного релиза не было.": "I designed three products for a fuel card provider: a web platform with dashboards for management company staff and dispatchers, a mobile app for drivers and a corporate site. The designs were implemented but did not launch publicly.",
+    "Спроектировала 3 продукта для экосистемы компании, обслуживающей топливные карты: кабинет менеджера УК и кабинет диспетчера для управления топливными картами, мобильное приложение водителя, корпоративный сайт. Проект готовится к релизу": "I designed three products for a fuel card provider: a web platform with dashboards for management company staff and dispatchers, a mobile app for drivers and a corporate site. The project is being prepared for launch.",
     "Авг 2024–фев 2025": "Aug 2024–Feb 2025",
     "Разрабатывала корпоративные сайты и лендинги, собирала сайты на Tilda.": "I designed corporate websites and landing pages and built sites in Tilda.",
     "Проводила UX-аудит на основе данных Яндекс.Метрики, находила проблемные участки страниц и предлагала изменения для роста конверсии.": "I ran UX audits using Yandex Metrica data, identified friction points and proposed changes to improve conversion.",
@@ -149,7 +149,7 @@ if (siteEnglish) {
     "Адаптивный дизайн": "Responsive design",
     "Дизайн-ревью": "Design reviews",
     "Инструменты": "Tools",
-    "Auto layout, UI-kit, переменные, компоненты.": "Auto layout, UI kits, variables and components.",
+    "Ui-kit, переменные, компоненты, auto layout": "UI kits, variables, components and auto layout.",
     "Моделирование простых объектов и сцен, создание анимаций и трансформаций с помощью шейдеров и нод.": "Modelling simple objects and scenes, and creating animations and transformations with shaders and nodes.",
     "Для креативов и видео: Nano Banana, Midjourney, Kling. Для кода: Claude Code, Codex.": "For visuals and video: Nano Banana, Midjourney and Kling. For code: Claude Code and Codex.",
     "Английский": "English",
@@ -184,6 +184,7 @@ if (siteEnglish) {
   }
   document.querySelector('.review-quote').lang = 'en';
   document.documentElement.lang = 'en';
+  document.title = 'Angela Masti. Portfolio';
 }
 
 for (const link of document.querySelectorAll('[data-language]')) {
