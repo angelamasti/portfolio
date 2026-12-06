@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ангела Масти — Портфолио</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    if (!location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('loading-intro');
+      setTimeout(() => document.documentElement.classList.remove('loading-intro', 'intro-exiting'), 12000);
+    }
+  </script>
+  <script defer src="case-lens.js"></script>
+  <script defer src="locale.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="page-loader" id="page-loader" hidden>
+    <div class="loader-brand" aria-hidden="true">
+      <span class="loader-name">Ангела<br>Масти</span>
+      <span class="loader-photo"><img src="assets/loader-portrait.png" alt="" width="360" height="360" fetchpriority="high"></span>
+      <span>Портфолио<br>Веб-дизайн</span>
+    </div>
+    <div class="loader-progress" role="progressbar" aria-label="Загрузка портфолио" aria-valuenow="0">
+      <span class="loader-percent" aria-hidden="true">0%</span>
+      <div class="loader-ticks" aria-hidden="true"></div>
+    </div>
+  </div>
+  <header class="header">
+    <a class="identity desktop" href="#home">
+      <img src="assets/avatar.png" alt="">
+      <span><span data-scramble>Ангела Масти</span><small>Middle Web &amp; UX / UI Designer</small></span>
+    </a>
+    <div class="languages desktop" aria-label="Язык">
+      <a class="wipe" data-language="ru" href="?lang=ru" aria-current="true">[ RU ]</a>
+      <a class="wipe" data-language="en" href="?lang=en">EN</a>
+    </div>
+    <div class="menu">
+      <button class="menu-toggle" aria-label="Меню" aria-controls="menu-panel" aria-expanded="false">
+        <span class="menu-caption"><i></i><span id="section-title" aria-hidden="true">Добро пожаловать в моё портфолио</span></span>
+        <span class="identity mobile"><img src="assets/avatar.png" alt=""><span><span data-scramble>Ангела Масти</span><small>Middle Web &amp; UX / UI Designer</small></span></span>
+        <img class="menu-icon" src="assets/menu.svg" alt="" data-open="assets/close.svg" data-closed="assets/menu.svg">
+      </button>
+      <div id="menu-panel" class="fade-panel" inert><div class="fade-panel-inner">
+        <nav class="navigation" aria-label="Разделы">
+          <a href="#projects"><span data-scramble>Проекты</span></a>
+          <a href="#about"><span data-scramble>Обо мне</span></a>
+          <a href="#reviews"><span data-scramble>Отзывы</span></a>
+        </nav>
+        <div class="menu-languages" aria-label="Язык">
+          <a data-language="ru" href="?lang=ru" aria-current="true">[ RU ]</a>
+          <a data-language="en" href="?lang=en">EN</a>
+        </div>
+        <div class="menu-actions">
+          <button class="wipe" data-contact aria-controls="contacts" aria-expanded="false"><span data-scramble>Связаться</span></button>
+          <button class="wipe" data-resume-open aria-haspopup="dialog" aria-controls="resume"><span data-scramble>Смотреть резюме</span></button>
+        </div>
+        <div id="contacts" class="fade-panel" inert>
+          <div class="contacts fade-panel-inner">
+            <a href="https://t.me/angmasti" target="_blank" rel="noopener noreferrer"><i><img src="assets/telegram.svg" alt=""></i><span><small data-scramble>Telegram</small>@angmasti</span></a>
+            <a href="mailto:angmasti31@gmail.com"><i><img src="assets/email.svg" alt=""></i><span><small data-scramble>Email</small>angmasti31@gmail.com</span></a>
+            <a href="tel:+79126911680"><i><img src="assets/phone.svg" alt=""></i><span><small data-scramble>Phone</small>+7 (912) 691-16-80</span></a>
+          </div>
+        </div>
+      </div>
+      </div>
+    </div>
+    <div class="header-actions desktop">
+      <button class="wipe" id="contact-trigger" aria-controls="contact-popover" aria-expanded="false"><span data-scramble>Связаться</span></button>
+      <span>·</span>
+      <button class="wipe" data-resume-open aria-haspopup="dialog" aria-controls="resume"><span data-scramble>Смотреть резюме</span></button>
+    </div>
+    <div id="contact-popover" class="contact-popover contacts desktop" aria-label="Контакты" inert>
+      <button class="contact-close" aria-label="Закрыть контакты"><span data-scramble>Связаться</span><img src="assets/close.svg" alt=""></button>
+    <a href="https://t.me/angmasti" target="_blank" rel="noopener noreferrer"><i><img src="assets/telegram.svg" alt=""></i><span><small data-scramble>Telegram</small>@angmasti</span></a>
+    <a href="mailto:angmasti31@gmail.com"><i><img src="assets/email.svg" alt=""></i><span><small data-scramble>Email</small>angmasti31@gmail.com</span></a>
+    <a href="tel:+79126911680"><i><img src="assets/phone.svg" alt=""></i><span><small data-scramble>Phone</small>+7 (912) 691-16-80</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home" data-section="Добро пожаловать в моё портфолио">
+      <div class="hero-stage">
+        <div class="intro">
+          <div class="intro-copy" id="audience-copy" role="tabpanel" aria-labelledby="tab-all">
+            <p class="descriptor" id="descriptor">С 2024 года</p>
+            <h1 id="headline">Создаю сайты и интерфейсы для производства, спорта, ритейла, финансов и IT, совмещая творческие идеи с юзабилити</h1>
+          </div>
+          <div class="tab-scroll">
+            <div class="audiences" role="tablist" aria-label="Версия вступления">
+              <span class="tab-indicator" aria-hidden="true"></span>
+              <button id="tab-all" role="tab" aria-selected="true" aria-controls="audience-copy"><span data-scramble>Для всех</span></button>
+              <button id="tab-art" role="tab" aria-selected="false" aria-controls="audience-copy" tabindex="-1"><span data-scramble>Арт-директорам</span></button>
+              <button id="tab-hr" role="tab" aria-selected="false" aria-controls="audience-copy" tabindex="-1"><span data-scramble>HR</span></button>
+              <button id="tab-pm" role="tab" aria-selected="false" aria-controls="audience-copy" tabindex="-1"><span data-scramble>Проджект-менеджерам</span></button>
+            </div>
+          </div>
+        </div>
+        <div class="collage" role="group" aria-label="Избранные проекты">
+          <div class="card delti"><img src="assets/case-02.webp" alt="Delti"></div>
+          <div class="card psg"><img src="assets/case-03.webp" alt="Paris Saint-Germain Academy Russia"></div>
+          <div class="card mono"><img src="assets/case-05.webp" alt="Mono"></div>
+          <div class="card ariant"><img src="assets/case-08.webp" alt="Ариант"></div>
+          <div class="card lombard"><img src="assets/case-06.webp" alt="Ваш ломбард"></div>
+          <div class="card baltika"><img src="assets/case-07.webp" alt="ФК Балтика"></div>
+          <div class="card fuel"><img src="assets/case-04.webp" alt="Приложение топливной карты"></div>
+          <div class="card nirva"><img src="assets/case-01.webp" alt="Nirva Gold"></div>
+        </div>
+      </div>
+    </section>
+    <section class="projects" id="projects" data-section="Задизайнено мной" aria-label="Проекты">
+      <div class="projects-stage">
+        <div class="project-copy">
+          <h2 id="project-title">Nirva</h2>
+          <p id="project-description">Nirva — ИИ-ассистент в формате украшения, который объединяет технологии эмоционального благополучия и эстетику ювелирного украшения. В дизайн-концепции сайта я раскрыла обе стороны продукта через интерактив, анимации и 3D-визуализацию, а на странице товара предусмотрела пошаговый конфигуратор для создания индивидуального украшения</p>
+          <p class="project-meta" id="project-meta">2026 · Дизайн сайта · конфигуратор</p>
+          <button type="button" class="project-mobile-open" aria-haspopup="dialog" aria-controls="case-viewer">Смотреть проект</button>
+        </div>
+        <span class="project-guide" aria-hidden="true"></span>
+        <div class="project-rail">
+          <div class="project-cards"></div>
+        </div>
+        <p class="project-index" aria-label="Номер проекта"><span id="project-index">01 / 08</span></p>
+        <div class="project-view" aria-hidden="true">
+          <img src="assets/project-eyes.svg" alt="" width="32" height="32"><span>Смотреть проект</span>
+        </div>
+      </div>
+    </section>
+    <section class="about" id="about" data-section="Немного обо мне" aria-label="Немного обо мне">
+      <div class="about-stage">
+        <h2 class="about-intro">Мне нравится искать в каждом проекте то, что отличает его от других, и передавать это через дизайн. Мой любимый момент — когда сайт чем-то удивляет, и хочется задержаться на нём чуть дольше</h2>
+        <div class="about-photo"><img src="assets/about-portrait.webp" alt="Портрет Ангелы Масти на фоне красного занавеса" width="948" height="1116" loading="lazy"></div>
+        <div class="about-note about-note-left">
+          <div class="about-statement"><p>У любого бизнеса и продукта есть свой<br>характер. Для каждого из них мне<br>интересно найти свой уникальный способ<br>общаться с пользователем через сайт</p></div>
+          <div><dl><dt>Опыт</dt><dd>2+ года<br>с 2024</dd></dl></div>
+          <div><dl><dt>Индустрии</dt><dd>Промышленность, спорт,<br>ритейл, финансы и IT</dd></dl></div>
+        </div>
+        <div class="about-note about-note-right">
+          <div class="about-statement"><p>Я стараюсь создавать дизайн, который<br>остаётся в памяти после того, как человек<br>закрывает вкладку, — как ощущение, образ<br>или деталь, к которой хочется вернуться</p></div>
+          <div><dl><dt>Экспертиза</dt><dd>Web &amp; UX / UI Design,<br>3D-modeling</dd></dl></div>
+          <div><dl><dt>Стек</dt><dd>Figma, Blender,<br>Claude Code, Codex</dd></dl></div>
+        </div>
+      </div>
+    </section>
+    <section class="reviews" id="reviews" data-section="Что говорят о работе со мной" aria-label="Что говорят о работе со мной">
+      <div class="review-choices" role="group" aria-label="Выбрать отзыв">
+        <button type="button" aria-label="Отзыв: Анастасия Донцова" aria-pressed="true"><img src="assets/review-1.webp" alt="" width="60" height="60"></button>
+        <button type="button" aria-label="Отзыв: Владислав Нефёдов" aria-pressed="false"><img src="assets/review-2.webp" alt="" width="60" height="60"></button>
+        <button type="button" aria-label="Отзыв: Павел Печёрских" aria-pressed="false"><img src="assets/review-3.webp" alt="" width="60" height="60"></button>
+      </div>
+      <figure class="review-content">
+        <span class="review-mark" aria-hidden="true">“</span>
+        <blockquote class="review-quote" lang="ru">Мне нравится работать с Ангелой, потому что она замечает, что именно делает бизнес или продукт особенным, и предлагает креативные идеи, которые помогают передать это через дизайн сайта</blockquote>
+        <figcaption class="review-credit"><span>Анастасия Донцова</span><small>Adelt, CEO &amp; Founder</small></figcaption>
+      </figure>
+    </section>
+    <footer class="final-contact final-contact--pink" id="contact" data-section="На этом всё" aria-label="Контакты">
+      <div class="final-stage">
+        <div class="final-outline"><span class="final-tag">Ещё здесь?</span></div>
+        <canvas class="final-code" aria-hidden="true"></canvas>
+        <div class="final-frame">
+          <div class="final-card">
+            <div class="final-body">
+              <h2 aria-label="Пора пообщаться">Пора <span aria-hidden="true"><span class="final-word">пообщаться</span><span class="final-caret"></span></span></h2>
+              <div class="final-actions">
+                <button class="wipe" type="button" aria-expanded="false" aria-controls="final-contacts-pink"><span data-scramble>Связаться</span></button>
+                <button class="wipe" type="button" data-resume-open aria-haspopup="dialog" aria-controls="resume"><span data-scramble>Смотреть резюме</span></button>
+              </div>
+              <div class="final-links contacts" id="final-contacts-pink" hidden>
+            <a href="https://t.me/angmasti" target="_blank" rel="noopener noreferrer"><i><img src="assets/telegram.svg" alt=""></i><span><small data-scramble>Telegram</small>@angmasti</span></a>
+            <a href="mailto:angmasti31@gmail.com"><i><img src="assets/email.svg" alt=""></i><span><small data-scramble>Email</small>angmasti31@gmail.com</span></a>
+            <a href="tel:+79126911680"><i><img src="assets/phone.svg" alt=""></i><span><small data-scramble>Phone</small>+7 (912) 691-16-80</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="final-cursor" aria-hidden="true"><img src="assets/contact-cursor.svg" alt="" width="22" height="22"><span>Ангела М</span></div>
+      </div>
+    </footer>
+  </main>
+  <dialog class="resume" id="resume" aria-labelledby="resume-name">
+    <div class="resume-toolbar">
+      <button class="wipe" type="button" data-resume-close autofocus><span data-scramble>[ X ] Закрыть</span></button>
+      <button class="resume-download" type="button" disabled title="PDF появится позже">Скачать PDF</button>
+    </div>
+    <div class="resume-scroll">
+      <div class="resume-profile">
+        <div class="resume-identity">
+          <h2 id="resume-name">Ангела Масти</h2>
+          <p class="resume-role">Middle Web &amp; UX / UI Designer</p>
+          <div class="resume-contacts" aria-label="Контакты">
+            <span><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5a5 5 0 0 0-5 5c0 3.2 5 8 5 8s5-4.8 5-8a5 5 0 0 0-5-5Zm0 7a2 2 0 1 1 0-4 2 2 0 0 1 0 4Z"/></svg>Екатеринбург</span><span><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M3 3h10v8H3zm-2 9h14v1.5H1z"/></svg>Удалённо</span>
+            <a href="https://t.me/angmasti" target="_blank" rel="noopener noreferrer"><img src="assets/telegram.svg" alt=""><span data-scramble>@angmasti</span></a>
+            <a href="mailto:angmasti31@gmail.com"><img src="assets/email.svg" alt=""><span data-scramble>angmasti31@gmail.com</span></a>
+            <a href="tel:+79126911680"><img src="assets/phone.svg" alt=""><span data-scramble>+7 (912) 691-16-80</span></a>
+          </div>
+        </div>
+        <img class="resume-portrait" src="assets/resume-portrait.webp" alt="" width="126" height="126" loading="lazy">
+        <p class="resume-summary">Проектирую многостраничные сайты, интернет-магазины и связанные с ними сервисы — личные кабинеты, десктопные и мобильные приложения. Веду дизайн от структуры и концепции до передачи макетов и проверки реализации. Провожу брифинги и защищаю решения перед заказчиками на русском и английском.</p>
+        <div class="resume-tabs" role="tablist" aria-label="Разделы резюме">
+            <span class="tab-indicator" aria-hidden="true"></span>
+            <button type="button" role="tab" id="resume-work-tab" aria-controls="resume-work" aria-selected="true"><span data-scramble>Опыт работы</span></button>
+            <button type="button" role="tab" id="resume-skills-tab" aria-controls="resume-skills" aria-selected="false" tabindex="-1"><span data-scramble>Навыки и образование</span></button>
+        </div>
+      </div>
+      <div id="resume-work" role="tabpanel" aria-labelledby="resume-work-tab" tabindex="0">
+        <section class="resume-entry">
+          <h3><a href="https://www.adelt.io/" target="_blank" rel="noopener noreferrer"><span data-scramble>Adelt</span></a></h3><p class="resume-date">Окт–дек 2026</p>
+          <ul>
+            <li><strong>Nirva AI.</strong> Разработала концепцию главной страницы и страницу товара с конфигуратором. Вела презентации и переговоры с заказчиком на английском. Сайт в разработке.</li>
+            <li><strong>Delti.</strong> Разработала лендинг, фирменный стиль и SMM-материалы для сервиса по продвижению бизнесов в нейросетях. Лендинг в разработке.</li>
+            <li><strong>SMM-материалы.</strong> Готовила макеты для сториз, постов и кейсов в Instagram, LinkedIn, Awwwards для клиентских и студийных проектов.</li>
+          </ul>
+        </section>
+        <section class="resume-entry">
+          <h3><a href="https://www.xpage.ru/" target="_blank" rel="noopener noreferrer"><span data-scramble>Xpage</span></a></h3><p class="resume-date">Фев 2025–окт 2026</p>
+          <ul>
+            <li><strong>Спроектировала более 10 сайтов и порталов</strong> для промышленных компаний и спортивных клубов, среди которых <a class="resume-case-link" href="https://vc-dynamo.ru/" target="_blank" rel="noopener noreferrer">ВК «Динамо-ЛО»</a>, <a class="resume-case-link" href="https://shop.fc-baltika.ru/" target="_blank" rel="noopener noreferrer">ФК «Балтика»</a>, <a class="resume-case-link" href="https://aiz.ru/" target="_blank" rel="noopener noreferrer">ЮАИЗ</a>, Ариант. Вела дизайн от создания структуры и прототипов до согласования концепции с клиентом, подготовки адаптивов и передачи в разработку. Собирала UI-киты в Figma, проводила дизайн-ревью реализации.</li>
+            <li><strong><a class="resume-case-link" href="https://psgacademy.ru/" target="_blank" rel="noopener noreferrer">PSG Academy Russia</a>.</strong> Разработала структуру, прототипы и визуальную концепцию многостраничного сайта футбольной академии. Спроектировала все страницы и адаптивы, напрямую согласовывала дизайн с клиентом.</li>
+            <li><strong><a class="resume-case-link" href="https://xn----7sbbdcq0cirx5f.xn--p1ai/" target="_blank" rel="noopener noreferrer">Ваш Ломбард</a>.</strong> Спроектировала 3 из 4 продуктов в экосистеме ломбарда: корпоративный сайт на 30+ страниц, интернет-магазин и личный кабинет со сценариями менеджмента займов и имущества. В запущенный MVP вошли главная страница, калькулятор займа, интернет-магазин, базовая версия кабинета.</li>
+            <li><strong>Скорей Залей.</strong> Спроектировала 3 продукта для экосистемы компании, обслуживающей топливные карты: кабинет менеджера УК и кабинет диспетчера для управления топливными картами, мобильное приложение водителя, корпоративный сайт. Макеты свёрстаны, публичного релиза не было.</li>
+          </ul>
+        </section>
+        <section class="resume-entry">
+          <h3><a href="https://futuremarkt.com/ru" target="_blank" rel="noopener noreferrer"><span data-scramble>Future Markt</span></a></h3><p class="resume-date">Авг 2024–фев 2025</p>
+          <ul>
+            <li>Разрабатывала корпоративные сайты и лендинги, собирала сайты на Tilda.</li>
+            <li>Проводила UX-аудит на основе данных Яндекс.Метрики, находила проблемные участки страниц и предлагала изменения для роста конверсии.</li>
+            <li>Проводила брифинги с зарубежными заказчиками и защищала дизайн-решения на английском.</li>
+          </ul>
+        </section>
+      </div>
+      <div id="resume-skills" role="tabpanel" aria-labelledby="resume-skills-tab" tabindex="0" hidden>
+        <section class="resume-entry"><h3>Веб-дизайн и UX/UI</h3>
+          <ul>
+            <li>Анализ целевой аудитории</li>
+            <li>Построение структуры сайта и пользовательских сценариев</li>
+            <li>Интерактивные прототипы</li>
+            <li>Визуальные концепции</li>
+            <li>Адаптивный дизайн</li>
+            <li>Дизайн-ревью</li>
+          </ul>
+        </section>
+        <section class="resume-entry"><h3>Инструменты</h3>
+          <ul><li><strong>Figma.</strong> Auto layout, UI-kit, переменные, компоненты.</li><li><strong>Blender.</strong> Моделирование простых объектов и сцен, создание анимаций и трансформаций с помощью шейдеров и нод.</li><li><strong>AI.</strong> Для креативов и видео: Nano Banana, Midjourney, Kling. Для кода: Claude Code, Codex.</li></ul>
+        </section>
+        <section class="resume-entry"><h3>Английский</h3>
+          <ul><li><strong>C2 (IELTS 8.5 — 2021).</strong> Свободный уровень с опытом переговоров, брифингов и презентаций.</li></ul>
+        </section>
+        <section class="resume-entry"><h3>Образование</h3>
+          <ul><li><strong>УрФУ.</strong> Международные отношения, бакалавриат 2017–2021.</li><li><strong>Skillbox.</strong> Веб-дизайн, 2024. Маркетинг, 2023.</li></ul>
+        </section>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="case-viewer" id="case-viewer" aria-label="Галерея проекта">
+    <div class="case-surface" tabindex="0" role="region" aria-label="Галерея проекта. Используйте стрелки для перемещения.">
+      <div class="case-mosaic" aria-hidden="true"></div>
+    </div>
+    <div class="case-header">
+      <div class="identity"><img src="assets/avatar.png" alt=""><span>Ангела Масти<small>Middle Web &amp; UX / UI Designer</small></span></div>
+      <button type="button" class="case-back wipe" autofocus><img src="assets/project-back.svg" alt=""><span data-scramble>Вернуться назад</span></button>
+    </div>
+    <span class="case-drag-hint" aria-hidden="true"><img src="assets/project-eyes.svg" alt=""><span>Потяни, чтобы посмотреть</span></span>
+    <div class="case-details">
+      <div class="fade-panel" id="case-detail-panel" inert>
+        <div class="fade-panel-inner">
+          <div class="case-detail-content">
+            <div class="case-detail-copy">
+              <h2></h2>
+              <p class="case-detail-summary"></p>
+            </div>
+            <div class="case-detail-facts">
+              <div class="case-detail-meta">
+                <div class="case-detail-agency" hidden><span>Агентство</span><p><a target="_blank" rel="noopener noreferrer"><span></span></a></p></div>
+                <div class="case-detail-year" hidden><span>Год</span><p></p></div>
+                <div class="case-detail-link"><span>Ссылка</span><p><a target="_blank" rel="noopener noreferrer" hidden>Открыть сайт</a><span>В разработке</span></p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button type="button" class="case-more" aria-expanded="false" aria-controls="case-detail-panel">
+        <span data-scramble>Подробнее о проекте</span><img src="assets/project-more.svg" alt="">
+      </button>
+    </div>
+  </dialog>
+  <div class="coordinates" aria-hidden="true"><span id="mouse-x">X: 0</span><span id="mouse-y">Y: 0</span></div>
+
+  <svg class="filter-definitions" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <filter id="water" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+        <feTurbulence type="fractalNoise" baseFrequency=".009 .015" numOctaves="2" seed="3" result="flow"/>
+        <feDisplacementMap id="water-wave" in="SourceGraphic" in2="flow" scale="0" xChannelSelector="R" yChannelSelector="G" result="wave"/>
+        <feComposite in="wave" in2="SourceGraphic" operator="atop" result="base"/>
+        <feDisplacementMap id="water-red" in="SourceGraphic" in2="flow" scale="0" xChannelSelector="R" yChannelSelector="G" result="redWave"/>
+        <feDisplacementMap id="water-blue" in="SourceGraphic" in2="flow" scale="0" xChannelSelector="R" yChannelSelector="G" result="blueWave"/>
+        <feComposite in="redWave" in2="base" operator="atop" result="redFill"/>
+        <feComposite in="blueWave" in2="base" operator="atop" result="blueFill"/>
+        <feColorMatrix in="redFill" type="matrix" values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0" result="red"/>
+        <feColorMatrix in="base" type="matrix" values="0 0 0 0 0  0 1 0 0 0  0 0 0 0 0  0 0 0 1 0" result="green"/>
+        <feColorMatrix in="blueFill" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 1 0 0  0 0 0 1 0" result="blue"/>
+        <feComposite in="red" in2="green" operator="arithmetic" k2="1" k3="1" result="yellow"/>
+        <feComposite in="yellow" in2="blue" operator="arithmetic" k2="1" k3="1" result="prism"/>
+        <feComposite in="prism" in2="SourceGraphic" operator="in"/>
+      </filter>
+    </defs>
+  </svg>
+</body>
+</html>
