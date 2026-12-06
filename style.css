@@ -209,7 +209,7 @@ html.intro-exiting .page-loader{animation:loader-lift var(--loader-exit-duration
 .project-index{position:absolute;bottom:var(--gutter);left:25%;transform:translateX(-50%);color:var(--muted)}
 .project-rail{--case-width:min(28.125vw,51svh);--case-height:calc(var(--case-width) * 1.13);position:absolute;inset:0 0 0 50%;border-left:1px solid #19161714;overflow:hidden}
 .project-guide{position:absolute;top:50%;left:50%;right:0;height:1px;background:#19161712;pointer-events:none;z-index:1}
-.project-guide::before,.project-guide::after{content:"";position:absolute;top:calc(50% - .5px);width:calc(19 * var(--scale));height:calc(24 * var(--scale));background:url(assets/project-guide.svg) center/contain no-repeat;transform:translateY(-50%)}
+.project-guide::before,.project-guide::after{content:"";position:absolute;top:50%;width:calc(19 * var(--scale));height:calc(24 * var(--scale));background:url(assets/project-guide.svg?v=3) center/contain no-repeat;transform:translateY(-50%)}
 .project-guide::before{left:calc(.5px - 1.5 * var(--scale))}
 .project-guide::after{right:0;transform:translateY(-50%) scaleX(-1)}
 .project-card{position:absolute;top:50%;left:52%;width:var(--case-width);height:var(--case-height);overflow:hidden;transform:translate(-50%,calc(-50% + var(--case-y,0px))) scale(var(--case-scale,1));opacity:var(--case-opacity,1);z-index:var(--case-z,1)}
