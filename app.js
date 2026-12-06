@@ -1343,6 +1343,8 @@ function initAbout() {
 
   const root = document.documentElement;
   let frame = 0;
+  let visualProgress;
+  let lastFrameTime;
   const unit = value => Math.max(0, Math.min(1, value));
   const ease = value => value * value * (3 - 2 * value);
   const smooth = value => value ** 3 * (value * (value * 6 - 15) + 10);
@@ -1355,17 +1357,17 @@ function initAbout() {
   }, { threshold: .22 });
   headingObserver.observe(intro);
 
-  function render() {
+  function render(now = performance.now()) {
     frame = 0;
     const rect = section.getBoundingClientRect();
     const height = stage.clientHeight;
     if (!height) return;
     if (motion.matches) {
+      visualProgress = lastFrameTime = undefined;
       root.style.removeProperty('--about-bg');
       root.style.removeProperty('--about-ink');
       return;
     }
-    const progress = unit(-rect.top / Math.max(1, section.offsetHeight - height));
     const viewHeight = mobile.matches ? innerHeight : height;
     const enter = ease(unit((viewHeight - rect.top) / (viewHeight * .64)));
     const reviewTop = mobile.matches ? reviews.getBoundingClientRect().top : rect.bottom;
@@ -1377,12 +1379,23 @@ function initAbout() {
     root.style.setProperty('--about-ink', color([25, 22, 23], [255, 255, 255], darkness));
 
     if (mobile.matches) {
+      visualProgress = lastFrameTime = undefined;
       const photo = portrait.getBoundingClientRect();
       const rounding = ease(unit((viewHeight * .85 - photo.top) / (viewHeight * .48)));
       stage.style.setProperty('--mobile-photo-radius', 48 * rounding + 'px');
       return;
     }
 
+    const targetProgress = unit(-rect.top / Math.max(1, section.offsetHeight - height));
+    const elapsed = Math.min(now - (lastFrameTime ?? now - 16), 32);
+    lastFrameTime = now;
+    visualProgress = mix(visualProgress ?? targetProgress, targetProgress, 1 - Math.exp(-elapsed / 170));
+    if (Math.abs(visualProgress - targetProgress) > .0003) schedule();
+    else {
+      visualProgress = targetProgress;
+      lastFrameTime = undefined;
+    }
+    const progress = visualProgress;
     const designScale = mobile.matches ? .85 : Math.min(1.4, Math.max(.65, innerWidth / 1920));
     const arrival = ease(unit(progress / .34));
     const wrap = unit((progress - .34) / (1 - .34));
